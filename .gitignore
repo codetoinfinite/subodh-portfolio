@@ -1,0 +1,14 @@
+# Claude / assistant files
+.claude/
+.claude-mem/
+.claude-state.md
+CLAUDE.md
+
+# Internal reference + working drafts
+_reference/
+*.docx
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
